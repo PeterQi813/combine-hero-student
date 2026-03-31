@@ -1,0 +1,141 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "cardInfo": {
+        "title": null,
+        "description": "Complete sensitive record for Morgan Scott (2nd grade, IEP)",
+        "thumbnailURL": null,
+        "notes": "Sensitive realm — HoS and Front Desk only"
+      },
+      "identity": {
+        "studentId": "TP-2026-0004",
+        "firstName": "Morgan",
+        "lastName": "Scott",
+        "preferredName": "Morgan",
+        "dateOfBirth": "2018-04-18",
+        "gradeLevel": { "value": "2nd" },
+        "enrollmentDate": "2023-09-05",
+        "withdrawalDate": null,
+        "active": true
+      },
+      "medical": {
+        "medicalConditions": null,
+        "allergies": [],
+        "medications": [],
+        "dietaryRestrictions": null,
+        "primaryPhysician": {
+          "name": "Dr. Rachel Torres",
+          "phone": "(212) 555-0410",
+          "fax": "(212) 555-0411",
+          "email": "rtorres@downtownpeds.com",
+          "address": {
+            "street1": "55 Murray St",
+            "street2": null,
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10007"
+          }
+        },
+        "medicalNotes": null
+      },
+      "family": {
+        "primaryParent": {
+          "firstName": "Lisa",
+          "lastName": "Scott",
+          "relationship": { "value": "mother" },
+          "email": "lisa.scott@email.com",
+          "phone": "(212) 555-0425",
+          "phoneAlt": null,
+          "workPhone": "(212) 555-0430",
+          "employer": "NYC Department of Education",
+          "address": {
+            "street1": "72 Reade St",
+            "street2": "Apt 3B",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10007"
+          },
+          "isPrimaryContact": true,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "secondaryParent": {
+          "firstName": "Tom",
+          "lastName": "Scott",
+          "relationship": { "value": "father" },
+          "email": "tom.scott@email.com",
+          "phone": "(917) 555-0440",
+          "phoneAlt": null,
+          "workPhone": null,
+          "employer": "Scott Creative Studio",
+          "address": {
+            "street1": "72 Reade St",
+            "street2": "Apt 3B",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10007"
+          },
+          "isPrimaryContact": false,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "emergencyContacts": [
+          {
+            "name": "Martha Scott",
+            "relationship": "Grandmother (paternal)",
+            "phone": "(718) 555-0455",
+            "phoneAlt": null,
+            "priority": 1,
+            "authorizedPickup": true,
+            "hasKey": false,
+            "notes": null
+          }
+        ],
+        "householdNotes": "Parents request immediate communication regarding any behavioral incidents."
+      },
+      "custody": {
+        "custodyArrangement": { "value": "joint" },
+        "custodyNotes": "Both parents at same address. No restrictions.",
+        "authorizedPickups": [],
+        "restrictedPersons": [],
+        "legalDocuments": null
+      },
+      "financial": {
+        "financialAidStatus": { "value": "financial-aid" },
+        "scholarshipPercent": 40,
+        "paymentStatus": { "value": "current" },
+        "billingNotes": "Financial aid renewed annually. Family qualifies for reduced lunch program."
+      },
+      "iep": {
+        "hasIEP": true,
+        "iepDate": "2025-08-20",
+        "iepSummary": "Morgan receives social-emotional support (2x/week, 30 min social skills group) and behavioral consultation. Goals focus on using self-regulation strategies independently when frustrated. Behavior intervention plan in place. Annual review August 2026.",
+        "has504": false,
+        "accommodations": "Break card available at desk; calm-down corner access; social skills group 2x/week; visual emotion thermometer; advance notice of schedule changes; positive reinforcement chart"
+      }
+    },
+    "relationships": {
+      "studentStub": {
+        "links": {
+          "self": "../Student/morgan-s"
+        },
+        "data": {
+          "type": "card",
+          "id": "https://app.boxel.ai/itp_project/combine-hero-student/Student/morgan-s"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student-full-profile",
+        "name": "StudentFullProfile"
+      }
+    }
+  }
+}

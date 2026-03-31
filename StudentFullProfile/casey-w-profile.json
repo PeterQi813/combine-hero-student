@@ -1,0 +1,150 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "cardInfo": {
+        "title": null,
+        "description": "Complete sensitive record for Casey Wilson (2nd grade)",
+        "thumbnailURL": null,
+        "notes": "Sensitive realm — HoS and Front Desk only"
+      },
+      "identity": {
+        "studentId": "TP-2026-0005",
+        "firstName": "Casey",
+        "lastName": "Wilson",
+        "preferredName": "Casey",
+        "dateOfBirth": "2018-08-30",
+        "gradeLevel": { "value": "2nd" },
+        "enrollmentDate": "2024-09-03",
+        "withdrawalDate": null,
+        "active": true
+      },
+      "medical": {
+        "medicalConditions": "Fine motor delay — receiving occupational therapy",
+        "allergies": [],
+        "medications": [],
+        "dietaryRestrictions": null,
+        "primaryPhysician": {
+          "name": "Dr. Amy Goldstein",
+          "phone": "(212) 555-0510",
+          "fax": "(212) 555-0511",
+          "email": "agoldstein@tribecapediatrics.com",
+          "address": {
+            "street1": "180 Greenwich St",
+            "street2": "Suite 400",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10007"
+          }
+        },
+        "medicalNotes": "Receives OT 2x/week with J. Novak. Pencil gripper provided. Progress review every 6 weeks."
+      },
+      "family": {
+        "primaryParent": {
+          "firstName": "Amanda",
+          "lastName": "Wilson",
+          "relationship": { "value": "mother" },
+          "email": "amanda.wilson@email.com",
+          "phone": "(212) 555-0525",
+          "phoneAlt": null,
+          "workPhone": "(212) 555-0530",
+          "employer": "Wilson Legal Group",
+          "address": {
+            "street1": "300 Canal St",
+            "street2": "Apt 7F",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10013"
+          },
+          "isPrimaryContact": true,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "secondaryParent": {
+          "firstName": "Robert",
+          "lastName": "Wilson",
+          "relationship": { "value": "father" },
+          "email": "robert.wilson@email.com",
+          "phone": "(917) 555-0540",
+          "phoneAlt": null,
+          "workPhone": "(212) 555-0545",
+          "employer": "FDNY",
+          "address": {
+            "street1": "300 Canal St",
+            "street2": "Apt 7F",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10013"
+          },
+          "isPrimaryContact": false,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "emergencyContacts": [
+          {
+            "name": "Patricia Wilson",
+            "relationship": "Grandmother (paternal)",
+            "phone": "(212) 555-0555",
+            "phoneAlt": null,
+            "priority": 1,
+            "authorizedPickup": true,
+            "hasKey": true,
+            "notes": "Lives in same building"
+          }
+        ],
+        "householdNotes": null
+      },
+      "custody": {
+        "custodyArrangement": { "value": "joint" },
+        "custodyNotes": "Both parents at same address. No restrictions.",
+        "authorizedPickups": [
+          {
+            "name": "Patricia Wilson",
+            "relationship": "Grandmother",
+            "phone": "(212) 555-0555",
+            "photoIdRequired": false,
+            "validUntil": "2027-06-30",
+            "notes": "Lives in same building, frequent pickup"
+          }
+        ],
+        "restrictedPersons": [],
+        "legalDocuments": null
+      },
+      "financial": {
+        "financialAidStatus": { "value": "none" },
+        "scholarshipPercent": 0,
+        "paymentStatus": { "value": "current" },
+        "billingNotes": null
+      },
+      "iep": {
+        "hasIEP": false,
+        "iepDate": null,
+        "iepSummary": null,
+        "has504": false,
+        "accommodations": null
+      }
+    },
+    "relationships": {
+      "studentStub": {
+        "links": {
+          "self": "../Student/casey-w"
+        },
+        "data": {
+          "type": "card",
+          "id": "https://app.boxel.ai/itp_project/combine-hero-student/Student/casey-w"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student-full-profile",
+        "name": "StudentFullProfile"
+      }
+    }
+  }
+}

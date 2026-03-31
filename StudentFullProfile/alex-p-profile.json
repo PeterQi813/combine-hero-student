@@ -1,0 +1,141 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "cardInfo": {
+        "title": null,
+        "description": "Complete sensitive record for Alex Park (2nd grade, 504 Plan)",
+        "thumbnailURL": null,
+        "notes": "Sensitive realm — HoS and Front Desk only"
+      },
+      "identity": {
+        "studentId": "TP-2026-0003",
+        "firstName": "Alex",
+        "lastName": "Park",
+        "preferredName": "Alex",
+        "dateOfBirth": "2017-11-05",
+        "gradeLevel": { "value": "2nd" },
+        "enrollmentDate": "2023-09-05",
+        "withdrawalDate": null,
+        "active": true
+      },
+      "medical": {
+        "medicalConditions": "Mild asthma (exercise-induced)",
+        "allergies": [],
+        "medications": [],
+        "dietaryRestrictions": null,
+        "primaryPhysician": {
+          "name": "Dr. Kevin Cho",
+          "phone": "(212) 555-0310",
+          "fax": "(212) 555-0311",
+          "email": "kcho@tribecapediatrics.com",
+          "address": {
+            "street1": "180 Greenwich St",
+            "street2": "Suite 400",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10007"
+          }
+        },
+        "medicalNotes": "Inhaler in nurse's office for exercise-induced symptoms. PE teacher informed."
+      },
+      "family": {
+        "primaryParent": {
+          "firstName": "Min",
+          "lastName": "Park",
+          "relationship": { "value": "mother" },
+          "email": "min.park@email.com",
+          "phone": "(212) 555-0325",
+          "phoneAlt": null,
+          "workPhone": "(212) 555-0330",
+          "employer": "Tribeca Film Institute",
+          "address": {
+            "street1": "200 Church St",
+            "street2": "Apt 5D",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10013"
+          },
+          "isPrimaryContact": true,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "secondaryParent": {
+          "firstName": "David",
+          "lastName": "Park",
+          "relationship": { "value": "father" },
+          "email": "david.park@email.com",
+          "phone": "(917) 555-0340",
+          "phoneAlt": null,
+          "workPhone": "(212) 555-0345",
+          "employer": "Park Engineering LLC",
+          "address": {
+            "street1": "200 Church St",
+            "street2": "Apt 5D",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10013"
+          },
+          "isPrimaryContact": false,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "emergencyContacts": [
+          {
+            "name": "Jenny Park",
+            "relationship": "Aunt (paternal)",
+            "phone": "(646) 555-0355",
+            "phoneAlt": null,
+            "priority": 1,
+            "authorizedPickup": true,
+            "hasKey": false,
+            "notes": "Works nearby, available for emergency pickup"
+          }
+        ],
+        "householdNotes": null
+      },
+      "custody": {
+        "custodyArrangement": { "value": "joint" },
+        "custodyNotes": "Both parents at same address. No restrictions.",
+        "authorizedPickups": [],
+        "restrictedPersons": [],
+        "legalDocuments": null
+      },
+      "financial": {
+        "financialAidStatus": { "value": "none" },
+        "scholarshipPercent": 0,
+        "paymentStatus": { "value": "current" },
+        "billingNotes": null
+      },
+      "iep": {
+        "hasIEP": false,
+        "iepDate": null,
+        "iepSummary": null,
+        "has504": true,
+        "accommodations": "Extended time on tests (1.5x); calculator permitted for multi-step math problems; chunked assignments with check-ins; preferential seating near teacher"
+      }
+    },
+    "relationships": {
+      "studentStub": {
+        "links": {
+          "self": "../Student/alex-p"
+        },
+        "data": {
+          "type": "card",
+          "id": "https://app.boxel.ai/itp_project/combine-hero-student/Student/alex-p"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student-full-profile",
+        "name": "StudentFullProfile"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "gradeLevel": {
+        "value": "2nd"
+      },
+      "photoUrl": "https://i.pravatar.cc/200?img=61",
+      "currentLocation": {
+        "location": null,
+        "status": {
+          "value": "absent"
+        },
+        "since": "2026-02-05T08:00:00Z"
+      },
+      "tags": [],
+      "location": "Absent",
+      "locationDetail": "Family appointment",
+      "returnTime": null,
+      "schedule": [],
+      "alerts": [],
+      "cardInfo": {
+        "title": null,
+        "description": "2nd grade student",
+        "thumbnailURL": null,
+        "notes": "Projection of full profile for daily operations"
+      }
+    },
+    "relationships": {
+      "fullProfile": {
+        "links": {
+          "self": "../StudentFullProfile/liam-c-profile"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student",
+        "name": "Student"
+      }
+    }
+  }
+}

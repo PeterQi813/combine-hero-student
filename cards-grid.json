@@ -1,0 +1,18 @@
+{
+  "data": {
+    "id": "https://app.boxel.ai/itp_project/combine-hero-student/cards-grid",
+    "meta": {
+      "realmURL": "https://app.boxel.ai/itp_project/combine-hero-student/",
+      "adoptsFrom": { "name": "CardsGrid", "module": "https://cardstack.com/base/cards-grid" }
+    },
+    "type": "card",
+    "attributes": {
+      "cardTitle": "Combine Hero Student",
+      "realmName": "Combine Hero Student"
+    },
+    "relationships": {},
+    "links": {
+      "self": "https://app.boxel.ai/itp_project/combine-hero-student/cards-grid"
+    }
+  }
+}

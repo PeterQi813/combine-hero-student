@@ -1,0 +1,70 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "gradeLevel": {
+        "value": "2nd"
+      },
+      "photoUrl": "https://i.pravatar.cc/200?img=12",
+      "currentLocation": {
+        "location": "Classroom 2A",
+        "status": {
+          "value": "in-class"
+        },
+        "since": "2026-02-05T08:45:00Z"
+      },
+      "tags": [
+        {
+          "label": "IEP",
+          "color": "#e05d50",
+          "tagType": {
+            "value": "accommodation"
+          }
+        }
+      ],
+      "location": "In Classroom",
+      "locationDetail": null,
+      "returnTime": null,
+      "schedule": [
+        { "time": "8:45", "activity": "Homeroom", "status": "Done", "result": "Present", "goalTag": null },
+        { "time": "9:00", "activity": "Reading Mastery L18", "status": "Done", "result": "15/18", "goalTag": "Goal: Reading fluency" },
+        { "time": "10:00", "activity": "DI Math Lesson 42", "status": "Current", "result": null, "goalTag": null },
+        { "time": "11:00", "activity": "Lunch + Recess", "status": "Upcoming", "result": null, "goalTag": null },
+        { "time": "12:30", "activity": "Writing Workshop", "status": "Upcoming", "result": null, "goalTag": null },
+        { "time": "2:00", "activity": "Art", "status": "Upcoming", "result": null, "goalTag": null }
+      ],
+      "alerts": [
+        { "alertType": "Medication", "urgency": "Urgent", "message": "Riley — ADHD med due @ 11:30 AM", "detail": "Nurse notified" }
+      ],
+      "cardInfo": {
+        "title": null,
+        "description": "2nd grade student with IEP, medication schedule",
+        "thumbnailURL": null,
+        "notes": "Projection of full profile for daily operations"
+      }
+    },
+    "relationships": {
+      "fullProfile": {
+        "links": {
+          "self": "../StudentFullProfile/riley-k-profile"
+        }
+      },
+      "supportStaff": {
+        "links": {
+          "self": "../Staff/ms-rivers"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student",
+        "name": "Student"
+      }
+    }
+  }
+}

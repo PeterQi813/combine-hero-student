@@ -1,0 +1,39 @@
+{
+  "data": {
+    "id": "https://app.boxel.ai/itp_project/combine-hero-student/index",
+    "meta": {
+      "realmURL": "https://app.boxel.ai/itp_project/combine-hero-student/",
+      "adoptsFrom": { "name": "IndexCard", "module": "https://cardstack.com/base/index" }
+    },
+    "type": "card",
+    "attributes": {
+      "cardTitle": "Combine Hero Student",
+      "realmName": "Combine Hero Student"
+    },
+    "relationships": {
+      "cardsGrid": {
+        "links": { "self": "./cards-grid" },
+        "data": { "type": "card", "id": "https://app.boxel.ai/itp_project/combine-hero-student/cards-grid" }
+      }
+    },
+    "links": {
+      "self": "https://app.boxel.ai/itp_project/combine-hero-student/index"
+    }
+  },
+  "included": [
+    {
+      "id": "https://app.boxel.ai/itp_project/combine-hero-student/cards-grid",
+      "meta": {
+        "realmURL": "https://app.boxel.ai/itp_project/combine-hero-student/",
+        "adoptsFrom": { "name": "CardsGrid", "module": "https://cardstack.com/base/cards-grid" }
+      },
+      "type": "card",
+      "attributes": {
+        "cardTitle": "Combine Hero Student",
+        "realmName": "Combine Hero Student"
+      },
+      "relationships": {},
+      "links": { "self": "./cards-grid" }
+    }
+  ]
+}

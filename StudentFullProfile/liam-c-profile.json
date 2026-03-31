@@ -1,0 +1,141 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "cardInfo": {
+        "title": null,
+        "description": "Complete sensitive record for Liam Carter (2nd grade)",
+        "thumbnailURL": null,
+        "notes": "Sensitive realm — HoS and Front Desk only"
+      },
+      "identity": {
+        "studentId": "TP-2026-0008",
+        "firstName": "Liam",
+        "lastName": "Carter",
+        "preferredName": "Liam",
+        "dateOfBirth": "2018-01-08",
+        "gradeLevel": { "value": "2nd" },
+        "enrollmentDate": "2023-09-05",
+        "withdrawalDate": null,
+        "active": true
+      },
+      "medical": {
+        "medicalConditions": null,
+        "allergies": [],
+        "medications": [],
+        "dietaryRestrictions": null,
+        "primaryPhysician": {
+          "name": "Dr. Elena Vasquez",
+          "phone": "(212) 555-0810",
+          "fax": "(212) 555-0811",
+          "email": "evasquez@nycpediatrics.com",
+          "address": {
+            "street1": "42 Broadway",
+            "street2": "Floor 8",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10004"
+          }
+        },
+        "medicalNotes": null
+      },
+      "family": {
+        "primaryParent": {
+          "firstName": "Maria",
+          "lastName": "Carter",
+          "relationship": { "value": "mother" },
+          "email": "maria.carter@email.com",
+          "phone": "(212) 555-0825",
+          "phoneAlt": null,
+          "workPhone": "(212) 555-0830",
+          "employer": "NYC Public Library",
+          "address": {
+            "street1": "45 Park Pl",
+            "street2": "Apt 9E",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10007"
+          },
+          "isPrimaryContact": true,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "secondaryParent": {
+          "firstName": "William",
+          "lastName": "Carter",
+          "relationship": { "value": "father" },
+          "email": "william.carter@email.com",
+          "phone": "(917) 555-0840",
+          "phoneAlt": null,
+          "workPhone": "(212) 555-0845",
+          "employer": "Carter Construction",
+          "address": {
+            "street1": "45 Park Pl",
+            "street2": "Apt 9E",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10007"
+          },
+          "isPrimaryContact": false,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "emergencyContacts": [
+          {
+            "name": "Rosa Martinez",
+            "relationship": "Grandmother (maternal)",
+            "phone": "(718) 555-0855",
+            "phoneAlt": null,
+            "priority": 1,
+            "authorizedPickup": true,
+            "hasKey": false,
+            "notes": "Speaks English and Spanish"
+          }
+        ],
+        "householdNotes": "Bilingual household (English and Spanish). Liam speaks both languages."
+      },
+      "custody": {
+        "custodyArrangement": { "value": "joint" },
+        "custodyNotes": "Both parents at same address. No restrictions.",
+        "authorizedPickups": [],
+        "restrictedPersons": [],
+        "legalDocuments": null
+      },
+      "financial": {
+        "financialAidStatus": { "value": "scholarship" },
+        "scholarshipPercent": 15,
+        "paymentStatus": { "value": "current" },
+        "billingNotes": "Academic merit scholarship. Renewed annually."
+      },
+      "iep": {
+        "hasIEP": false,
+        "iepDate": null,
+        "iepSummary": null,
+        "has504": false,
+        "accommodations": null
+      }
+    },
+    "relationships": {
+      "studentStub": {
+        "links": {
+          "self": "../Student/liam-c"
+        },
+        "data": {
+          "type": "card",
+          "id": "https://app.boxel.ai/itp_project/combine-hero-student/Student/liam-c"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student-full-profile",
+        "name": "StudentFullProfile"
+      }
+    }
+  }
+}

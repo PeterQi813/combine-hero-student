@@ -1,0 +1,62 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "gradeLevel": {
+        "value": "2nd"
+      },
+      "photoUrl": "https://i.pravatar.cc/200?img=48",
+      "currentLocation": {
+        "location": "OT Room",
+        "status": {
+          "value": "specialist"
+        },
+        "since": "2026-02-05T09:00:00Z"
+      },
+      "tags": [],
+      "location": "At Specialists",
+      "locationDetail": "OT with J. Novak",
+      "returnTime": "Back 10:45",
+      "schedule": [
+        { "time": "8:45", "activity": "Homeroom", "status": "Done", "result": "Present", "goalTag": null },
+        { "time": "9:00", "activity": "OT Session — Fine Motor", "status": "Current", "result": null, "goalTag": "Goal: Fine motor" },
+        { "time": "10:45", "activity": "DI Math Lesson 44", "status": "Upcoming", "result": null, "goalTag": null },
+        { "time": "11:00", "activity": "Lunch + Recess", "status": "Upcoming", "result": null, "goalTag": null },
+        { "time": "12:30", "activity": "Reading Mastery L20", "status": "Upcoming", "result": null, "goalTag": null },
+        { "time": "2:00", "activity": "Music", "status": "Upcoming", "result": null, "goalTag": null }
+      ],
+      "alerts": [
+        { "alertType": "Pickup Change", "urgency": "Info", "message": "Casey — Dad picking up @ 3:00 (early)", "detail": "Office notified" }
+      ],
+      "cardInfo": {
+        "title": null,
+        "description": "2nd grade student",
+        "thumbnailURL": null,
+        "notes": "Projection of full profile for daily operations"
+      }
+    },
+    "relationships": {
+      "fullProfile": {
+        "links": {
+          "self": "../StudentFullProfile/casey-w-profile"
+        }
+      },
+      "supportStaff": {
+        "links": {
+          "self": "../Staff/j-novak"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student",
+        "name": "Student"
+      }
+    }
+  }
+}

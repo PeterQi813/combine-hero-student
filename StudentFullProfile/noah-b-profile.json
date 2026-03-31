@@ -1,0 +1,141 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "cardInfo": {
+        "title": null,
+        "description": "Complete sensitive record for Noah Brooks (2nd grade)",
+        "thumbnailURL": null,
+        "notes": "Sensitive realm — HoS and Front Desk only"
+      },
+      "identity": {
+        "studentId": "TP-2026-0006",
+        "firstName": "Noah",
+        "lastName": "Brooks",
+        "preferredName": "Noah",
+        "dateOfBirth": "2017-12-14",
+        "gradeLevel": { "value": "2nd" },
+        "enrollmentDate": "2023-09-05",
+        "withdrawalDate": null,
+        "active": true
+      },
+      "medical": {
+        "medicalConditions": "Speech articulation disorder — receiving speech therapy",
+        "allergies": [],
+        "medications": [],
+        "dietaryRestrictions": null,
+        "primaryPhysician": {
+          "name": "Dr. Michael Torres",
+          "phone": "(212) 555-0610",
+          "fax": "(212) 555-0611",
+          "email": "mtorres@downtownpeds.com",
+          "address": {
+            "street1": "55 Murray St",
+            "street2": null,
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10007"
+          }
+        },
+        "medicalNotes": "Receives speech therapy 2x/week with Dr. Patel. Working on /r/ and /l/ sound production. Progress reviewed quarterly."
+      },
+      "family": {
+        "primaryParent": {
+          "firstName": "Jennifer",
+          "lastName": "Brooks",
+          "relationship": { "value": "mother" },
+          "email": "jennifer.brooks@email.com",
+          "phone": "(212) 555-0625",
+          "phoneAlt": null,
+          "workPhone": "(212) 555-0630",
+          "employer": "Mount Sinai Hospital",
+          "address": {
+            "street1": "88 Leonard St",
+            "street2": "Apt 14A",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10013"
+          },
+          "isPrimaryContact": true,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "secondaryParent": {
+          "firstName": "Michael",
+          "lastName": "Brooks",
+          "relationship": { "value": "father" },
+          "email": "michael.brooks@email.com",
+          "phone": "(917) 555-0640",
+          "phoneAlt": null,
+          "workPhone": "(212) 555-0645",
+          "employer": "Brooks & Associates CPAs",
+          "address": {
+            "street1": "88 Leonard St",
+            "street2": "Apt 14A",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10013"
+          },
+          "isPrimaryContact": false,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "emergencyContacts": [
+          {
+            "name": "Linda Brooks",
+            "relationship": "Grandmother (paternal)",
+            "phone": "(718) 555-0655",
+            "phoneAlt": null,
+            "priority": 1,
+            "authorizedPickup": true,
+            "hasKey": false,
+            "notes": null
+          }
+        ],
+        "householdNotes": null
+      },
+      "custody": {
+        "custodyArrangement": { "value": "joint" },
+        "custodyNotes": "Both parents at same address. No restrictions.",
+        "authorizedPickups": [],
+        "restrictedPersons": [],
+        "legalDocuments": null
+      },
+      "financial": {
+        "financialAidStatus": { "value": "none" },
+        "scholarshipPercent": 0,
+        "paymentStatus": { "value": "current" },
+        "billingNotes": null
+      },
+      "iep": {
+        "hasIEP": false,
+        "iepDate": null,
+        "iepSummary": null,
+        "has504": false,
+        "accommodations": null
+      }
+    },
+    "relationships": {
+      "studentStub": {
+        "links": {
+          "self": "../Student/noah-b"
+        },
+        "data": {
+          "type": "card",
+          "id": "https://app.boxel.ai/itp_project/combine-hero-student/Student/noah-b"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student-full-profile",
+        "name": "StudentFullProfile"
+      }
+    }
+  }
+}

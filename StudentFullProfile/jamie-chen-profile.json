@@ -1,0 +1,184 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "StudentFullProfile",
+        "module": "../student-full-profile"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "iep": {
+        "has504": false,
+        "hasIEP": true,
+        "iepDate": "2025-09-15",
+        "iepSummary": "Jamie receives speech-language services (2x/week, 30 min) and supplemental math instruction. Goals focus on counting with 1:1 correspondence and requesting help appropriately. Annual review scheduled September 2026.",
+        "accommodations": "Preferential seating near teacher; extended time on math assessments; visual schedule in desk; sensory break card available; nut-free environment enforced in classroom"
+      },
+      "family": {
+        "primaryParent": {
+          "email": "wei.chen@email.com",
+          "phone": "(212) 555-0188",
+          "address": {
+            "city": "New York",
+            "state": "NY",
+            "street1": "85 Worth St",
+            "street2": "Apt 12C",
+            "zipCode": "10013"
+          },
+          "employer": "Chen & Associates Architecture",
+          "lastName": "Chen",
+          "phoneAlt": null,
+          "firstName": "Wei",
+          "workPhone": "(212) 555-0199",
+          "portalAccess": true,
+          "relationship": {
+            "value": "mother"
+          },
+          "receivesReports": true,
+          "isPrimaryContact": true
+        },
+        "householdNotes": "Bilingual household (English and Mandarin). Jamie speaks both languages fluently.",
+        "secondaryParent": {
+          "email": "david.chen@email.com",
+          "phone": "(212) 555-0177",
+          "address": {
+            "city": "New York",
+            "state": "NY",
+            "street1": "85 Worth St",
+            "street2": "Apt 12C",
+            "zipCode": "10013"
+          },
+          "employer": "NYU Langone Health",
+          "lastName": "Chen",
+          "phoneAlt": null,
+          "firstName": "David",
+          "workPhone": "(917) 555-0133",
+          "portalAccess": true,
+          "relationship": {
+            "value": "father"
+          },
+          "receivesReports": true,
+          "isPrimaryContact": false
+        },
+        "emergencyContacts": [
+          {
+            "name": "Wei Li",
+            "relationship": "Aunt (maternal)",
+            "phone": "(212) 555-0166",
+            "phoneAlt": null,
+            "priority": 1,
+            "authorizedPickup": true,
+            "hasKey": true,
+            "notes": "Lives nearby, speaks Mandarin and English"
+          },
+          {
+            "name": "Grandma Chen",
+            "relationship": "Grandmother (paternal)",
+            "phone": "(718) 555-0122",
+            "phoneAlt": null,
+            "priority": 2,
+            "authorizedPickup": true,
+            "hasKey": false,
+            "notes": "Limited English — Mandarin preferred"
+          }
+        ]
+      },
+      "custody": {
+        "custodyNotes": "Both parents live at same address. Joint custody, no restrictions.",
+        "legalDocuments": null,
+        "authorizedPickups": [
+          {
+            "name": "Wei Li",
+            "relationship": "Aunt",
+            "phone": "(212) 555-0166",
+            "photoIdRequired": true,
+            "validUntil": "2027-06-30",
+            "notes": "Regular pickup on Wednesdays"
+          }
+        ],
+        "restrictedPersons": [],
+        "custodyArrangement": {
+          "value": "joint"
+        }
+      },
+      "medical": {
+        "allergies": [
+          {
+            "allergen": "Peanuts",
+            "severity": {
+              "value": "severe"
+            },
+            "reaction": "Anaphylaxis — throat swelling, hives, difficulty breathing",
+            "treatment": "Administer EpiPen auto-injector immediately, call 911",
+            "epiPenRequired": true,
+            "notes": "EpiPen stored in nurse's office and classroom emergency kit. All staff trained."
+          },
+          {
+            "allergen": "Tree Nuts",
+            "severity": {
+              "value": "moderate"
+            },
+            "reaction": "Hives, stomach pain",
+            "treatment": "Administer Benadryl, monitor for escalation",
+            "epiPenRequired": false,
+            "notes": "Cross-contamination risk with peanut allergy"
+          }
+        ],
+        "medications": [],
+        "medicalNotes": "Annual allergy re-evaluation due September 2026. Parent requests advance notice of any food-related classroom activities.",
+        "primaryPhysician": {
+          "fax": "(212) 555-0143",
+          "name": "Dr. Linda Huang",
+          "email": "lhuang@tribecapediatrics.com",
+          "phone": "(212) 555-0142",
+          "address": {
+            "city": "New York",
+            "state": "NY",
+            "street1": "180 Greenwich St",
+            "street2": "Suite 400",
+            "zipCode": "10007"
+          }
+        },
+        "medicalConditions": "No chronic medical conditions",
+        "dietaryRestrictions": "Nut-free diet required. Must sit at nut-free table during lunch."
+      },
+      "cardInfo": {
+        "notes": "Sensitive realm — HoS and Front Desk only",
+        "title": null,
+        "description": "Complete sensitive record for Jamie Chen (2nd grade, IEP + Allergy)",
+        "thumbnailURL": null
+      },
+      "identity": {
+        "active": true,
+        "lastName": "Chen",
+        "firstName": "Jacky",
+        "studentId": "TP-2026-0001",
+        "gradeLevel": {
+          "value": "2nd"
+        },
+        "dateOfBirth": "2018-06-12",
+        "preferredName": "Jamie",
+        "enrollmentDate": "2023-09-05",
+        "withdrawalDate": null
+      },
+      "financial": {
+        "billingNotes": null,
+        "paymentStatus": {
+          "value": "current"
+        },
+        "financialAidStatus": {
+          "value": "none"
+        },
+        "scholarshipPercent": 0
+      }
+    },
+    "relationships": {
+      "studentStub": {
+        "links": {
+          "self": "../Student/jamie-chen"
+        }
+      }
+    }
+  }
+}

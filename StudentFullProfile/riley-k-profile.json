@@ -1,0 +1,162 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "cardInfo": {
+        "title": null,
+        "description": "Complete sensitive record for Riley Kim (2nd grade, IEP + Medication)",
+        "thumbnailURL": null,
+        "notes": "Sensitive realm — HoS and Front Desk only"
+      },
+      "identity": {
+        "studentId": "TP-2026-0002",
+        "firstName": "Riley",
+        "lastName": "Kim",
+        "preferredName": "Riley",
+        "dateOfBirth": "2018-09-23",
+        "gradeLevel": { "value": "2nd" },
+        "enrollmentDate": "2024-01-08",
+        "withdrawalDate": null,
+        "active": true
+      },
+      "medical": {
+        "medicalConditions": "ADHD (Attention Deficit Hyperactivity Disorder) — diagnosed 2024",
+        "allergies": [],
+        "medications": [
+          {
+            "medicationName": "Methylphenidate (Ritalin)",
+            "dosage": "10 mg",
+            "frequency": "Once daily at school (11:30 AM)",
+            "administeredAt": { "value": "school-nurse" },
+            "prescribingDoctor": "Dr. Sarah Kim-Park",
+            "startDate": "2025-01-15",
+            "endDate": null,
+            "sideEffects": "May reduce appetite at lunch. Monitor for irritability in afternoon.",
+            "notes": "Medication stored in nurse's office. Parent sends monthly refill. Nurse notified each morning."
+          }
+        ],
+        "dietaryRestrictions": null,
+        "primaryPhysician": {
+          "name": "Dr. Sarah Kim-Park",
+          "phone": "(212) 555-0201",
+          "fax": "(212) 555-0202",
+          "email": "skimpark@nycpediatrics.com",
+          "address": {
+            "street1": "42 Broadway",
+            "street2": "Floor 8",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10004"
+          }
+        },
+        "medicalNotes": "ADHD medication review every 3 months with Dr. Kim-Park. Next review March 2026."
+      },
+      "family": {
+        "primaryParent": {
+          "firstName": "Sarah",
+          "lastName": "Kim",
+          "relationship": { "value": "mother" },
+          "email": "sarah.kim@email.com",
+          "phone": "(212) 555-0215",
+          "phoneAlt": null,
+          "workPhone": "(212) 555-0220",
+          "employer": "Goldman Sachs",
+          "address": {
+            "street1": "150 Hudson St",
+            "street2": "Apt 8A",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10013"
+          },
+          "isPrimaryContact": true,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "secondaryParent": {
+          "firstName": "James",
+          "lastName": "Kim",
+          "relationship": { "value": "father" },
+          "email": "james.kim@email.com",
+          "phone": "(917) 555-0230",
+          "phoneAlt": null,
+          "workPhone": null,
+          "employer": "Kim Digital Media",
+          "address": {
+            "street1": "150 Hudson St",
+            "street2": "Apt 8A",
+            "city": "New York",
+            "state": "NY",
+            "zipCode": "10013"
+          },
+          "isPrimaryContact": false,
+          "portalAccess": true,
+          "receivesReports": true
+        },
+        "emergencyContacts": [
+          {
+            "name": "Grace Kim",
+            "relationship": "Grandmother (maternal)",
+            "phone": "(718) 555-0245",
+            "phoneAlt": null,
+            "priority": 1,
+            "authorizedPickup": true,
+            "hasKey": false,
+            "notes": "Available weekday afternoons"
+          }
+        ],
+        "householdNotes": "Both parents work full-time. Grandmother assists with afterschool pickup on Tuesdays and Thursdays."
+      },
+      "custody": {
+        "custodyArrangement": { "value": "joint" },
+        "custodyNotes": "Both parents at same address. No restrictions.",
+        "authorizedPickups": [
+          {
+            "name": "Grace Kim",
+            "relationship": "Grandmother",
+            "phone": "(718) 555-0245",
+            "photoIdRequired": false,
+            "validUntil": "2027-06-30",
+            "notes": "Regular pickup Tue/Thu"
+          }
+        ],
+        "restrictedPersons": [],
+        "legalDocuments": null
+      },
+      "financial": {
+        "financialAidStatus": { "value": "scholarship" },
+        "scholarshipPercent": 25,
+        "paymentStatus": { "value": "current" },
+        "billingNotes": "Scholarship renewed annually. Next review August 2026."
+      },
+      "iep": {
+        "hasIEP": true,
+        "iepDate": "2025-10-01",
+        "iepSummary": "Riley receives reading intervention (3x/week, 30 min) targeting fluency and decoding. ADHD accommodations in place. Goals focus on reading grade-level passages at 70+ WPM and sustained attention during independent work. Annual review October 2026.",
+        "has504": false,
+        "accommodations": "Extended time on all tests (1.5x); frequent movement breaks; preferential seating away from distractions; check-in after directions; medication administered by nurse at 11:30 AM daily"
+      }
+    },
+    "relationships": {
+      "studentStub": {
+        "links": {
+          "self": "../Student/riley-k"
+        },
+        "data": {
+          "type": "card",
+          "id": "https://app.boxel.ai/itp_project/combine-hero-student/Student/riley-k"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student-full-profile",
+        "name": "StudentFullProfile"
+      }
+    }
+  }
+}

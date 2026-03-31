@@ -1,0 +1,68 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "gradeLevel": {
+        "value": "2nd"
+      },
+      "photoUrl": "https://i.pravatar.cc/200?img=59",
+      "currentLocation": {
+        "location": "Classroom 2A",
+        "status": {
+          "value": "in-class"
+        },
+        "since": "2026-02-05T08:45:00Z"
+      },
+      "tags": [
+        {
+          "label": "504 Plan",
+          "color": "#7c5fc4",
+          "tagType": {
+            "value": "accommodation"
+          }
+        }
+      ],
+      "location": "In Classroom",
+      "locationDetail": null,
+      "returnTime": null,
+      "schedule": [
+        { "time": "8:45", "activity": "Homeroom", "status": "Done", "result": "Present", "goalTag": null },
+        { "time": "9:00", "activity": "DI Math Lesson 48", "status": "Done", "result": "16/20", "goalTag": "Goal: Word problems" },
+        { "time": "10:00", "activity": "Reading Mastery L24", "status": "Current", "result": null, "goalTag": null },
+        { "time": "11:00", "activity": "Lunch + Recess", "status": "Upcoming", "result": null, "goalTag": null },
+        { "time": "12:30", "activity": "Science: Ecosystems", "status": "Upcoming", "result": null, "goalTag": null },
+        { "time": "2:00", "activity": "PE", "status": "Upcoming", "result": null, "goalTag": null }
+      ],
+      "alerts": [],
+      "cardInfo": {
+        "title": null,
+        "description": "2nd grade student with 504 plan",
+        "thumbnailURL": null,
+        "notes": "Projection of full profile for daily operations"
+      }
+    },
+    "relationships": {
+      "fullProfile": {
+        "links": {
+          "self": "../StudentFullProfile/alex-p-profile"
+        }
+      },
+      "supportStaff": {
+        "links": {
+          "self": "../Staff/mr-reyes"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student",
+        "name": "Student"
+      }
+    }
+  }
+}

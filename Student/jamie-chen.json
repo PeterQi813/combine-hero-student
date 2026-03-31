@@ -1,0 +1,165 @@
+{
+  "data": {
+    "meta": {
+      "adoptsFrom": {
+        "name": "Student",
+        "module": "../student"
+      }
+    },
+    "type": "card",
+    "attributes": {
+      "tags": [
+        {
+          "label": "IEP",
+          "color": "#e05d50",
+          "tagType": {
+            "value": "accommodation"
+          }
+        },
+        {
+          "label": "Allergy Alert",
+          "color": "#c08b30",
+          "tagType": {
+            "value": "medical"
+          }
+        }
+      ],
+      "alerts": [
+        {
+          "alertType": "Pickup Change",
+          "urgency": "Urgent",
+          "message": "Jamie → Aunt Wei @ 3:30",
+          "detail": "Verified 8:15 AM"
+        },
+        {
+          "alertType": "Parent Note",
+          "urgency": "Info",
+          "message": "Poor sleep last night — may be tired",
+          "detail": null
+        }
+      ],
+      "cardInfo": {
+        "notes": "Projection of full profile for daily operations",
+        "title": null,
+        "description": "2nd grade student with IEP and allergy alert",
+        "thumbnailURL": null
+      },
+      "location": "In Classroom",
+      "photoUrl": "https://i.pravatar.cc/200?img=33",
+      "schedule": [
+        {
+          "time": "8:45",
+          "activity": "Homeroom",
+          "status": "Done",
+          "result": "Present",
+          "goalTag": null
+        },
+        {
+          "time": "9:00",
+          "activity": "DI Math Lesson 45",
+          "status": "Done",
+          "result": "18/20",
+          "goalTag": null
+        },
+        {
+          "time": "10:00",
+          "activity": "Reading Mastery L22",
+          "status": "Current",
+          "result": null,
+          "goalTag": null
+        },
+        {
+          "time": "11:00",
+          "activity": "Lunch + Recess",
+          "status": "Upcoming",
+          "result": null,
+          "goalTag": null
+        },
+        {
+          "time": "12:30",
+          "activity": "Science: Ecosystems",
+          "status": "Upcoming",
+          "result": null,
+          "goalTag": null
+        },
+        {
+          "time": "2:00",
+          "activity": "Social Skills Group",
+          "status": "Upcoming",
+          "result": null,
+          "goalTag": "Goal: Request help"
+        }
+      ],
+      "gradeLevel": {
+        "value": "2nd"
+      },
+      "returnTime": null,
+      "primaryParent": {
+        "email": null,
+        "phone": null,
+        "address": {
+          "city": null,
+          "state": null,
+          "street1": null,
+          "street2": null,
+          "zipCode": null
+        },
+        "employer": null,
+        "lastName": null,
+        "phoneAlt": null,
+        "firstName": null,
+        "workPhone": null,
+        "portalAccess": false,
+        "relationship": {
+          "value": null
+        },
+        "receivesReports": false,
+        "isPrimaryContact": false
+      },
+      "staffingRatio": null,
+      "locationDetail": null,
+      "currentLocation": {
+        "since": "2026-02-05T08:45:00Z",
+        "status": {
+          "value": "in-class"
+        },
+        "location": "Classroom 2A"
+      },
+      "secondaryParent": {
+        "email": null,
+        "phone": null,
+        "address": {
+          "city": null,
+          "state": null,
+          "street1": null,
+          "street2": null,
+          "zipCode": null
+        },
+        "employer": null,
+        "lastName": null,
+        "phoneAlt": null,
+        "firstName": null,
+        "workPhone": null,
+        "portalAccess": false,
+        "relationship": {
+          "value": null
+        },
+        "receivesReports": false,
+        "isPrimaryContact": false
+      },
+      "emergencyContacts": []
+    },
+    "relationships": {
+      "fullProfile": {
+        "links": {
+          "self": "../StudentFullProfile/jamie-chen-profile"
+        }
+      },
+      "supportStaff": {
+        "links": {
+          "self": "../Staff/ms-rivers"
+        }
+      }
+    }
+  }
+}

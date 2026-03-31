@@ -1,0 +1,68 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "gradeLevel": {
+        "value": "2nd"
+      },
+      "photoUrl": "https://i.pravatar.cc/200?img=25",
+      "currentLocation": {
+        "location": "Classroom 2A",
+        "status": {
+          "value": "in-class"
+        },
+        "since": "2026-02-05T08:45:00Z"
+      },
+      "tags": [
+        {
+          "label": "IEP",
+          "color": "#e05d50",
+          "tagType": {
+            "value": "accommodation"
+          }
+        }
+      ],
+      "location": "In Classroom",
+      "locationDetail": null,
+      "returnTime": null,
+      "schedule": [
+        { "time": "8:45", "activity": "Homeroom", "status": "Done", "result": "Present", "goalTag": null },
+        { "time": "9:00", "activity": "DI Math Lesson 43", "status": "Done", "result": "14/20", "goalTag": null },
+        { "time": "10:00", "activity": "Reading Mastery L17", "status": "Current", "result": null, "goalTag": null },
+        { "time": "11:00", "activity": "Lunch + Recess", "status": "Upcoming", "result": null, "goalTag": null },
+        { "time": "12:30", "activity": "Social Skills Group", "status": "Upcoming", "result": null, "goalTag": "Goal: Self-regulation" },
+        { "time": "2:00", "activity": "Science: Ecosystems", "status": "Upcoming", "result": null, "goalTag": null }
+      ],
+      "alerts": [],
+      "cardInfo": {
+        "title": null,
+        "description": "2nd grade student with IEP",
+        "thumbnailURL": null,
+        "notes": "Projection of full profile for daily operations"
+      }
+    },
+    "relationships": {
+      "fullProfile": {
+        "links": {
+          "self": "../StudentFullProfile/morgan-s-profile"
+        }
+      },
+      "supportStaff": {
+        "links": {
+          "self": "../Staff/mr-reyes"
+        }
+      },
+      "cardInfo.theme": {
+        "links": {
+          "self": null
+        }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student",
+        "name": "Student"
+      }
+    }
+  }
+}
